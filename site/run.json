@@ -1,0 +1,215 @@
+{
+  "network": "regtest",
+  "implementation": "Bitcoin Core daemon version v30.2.0 bitcoind",
+  "batch": 4,
+  "events": [
+    {
+      "note": "Three sites connected on an empty private chain.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 0,
+          "generated": 0,
+          "peers": 2,
+          "tip": "0f9188f13cb7b2c71f2a335e3a4fc328bf5beb436012afca590b1a11466e2206"
+        },
+        {
+          "site": "Bale",
+          "height": 0,
+          "generated": 0,
+          "peers": 1,
+          "tip": "0f9188f13cb7b2c71f2a335e3a4fc328bf5beb436012afca590b1a11466e2206"
+        },
+        {
+          "site": "Cinder",
+          "height": 0,
+          "generated": 0,
+          "peers": 1,
+          "tip": "0f9188f13cb7b2c71f2a335e3a4fc328bf5beb436012afca590b1a11466e2206"
+        }
+      ]
+    },
+    {
+      "note": "Atlas produced 4 blocks. All sites verified the new tip.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 4,
+          "generated": 4,
+          "peers": 2,
+          "tip": "013d5b08f299d9f319648f164eeb90ee4924be76af8e8ab2da618d24a1408d59"
+        },
+        {
+          "site": "Bale",
+          "height": 4,
+          "generated": 0,
+          "peers": 1,
+          "tip": "013d5b08f299d9f319648f164eeb90ee4924be76af8e8ab2da618d24a1408d59"
+        },
+        {
+          "site": "Cinder",
+          "height": 4,
+          "generated": 0,
+          "peers": 1,
+          "tip": "013d5b08f299d9f319648f164eeb90ee4924be76af8e8ab2da618d24a1408d59"
+        }
+      ]
+    },
+    {
+      "note": "Bale produced 4 blocks. All sites verified the new tip.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 8,
+          "generated": 4,
+          "peers": 2,
+          "tip": "03c3604cf49f6beae83810481ada7832566aa598470fb17dcd46586c93dcddcb"
+        },
+        {
+          "site": "Bale",
+          "height": 8,
+          "generated": 4,
+          "peers": 1,
+          "tip": "03c3604cf49f6beae83810481ada7832566aa598470fb17dcd46586c93dcddcb"
+        },
+        {
+          "site": "Cinder",
+          "height": 8,
+          "generated": 0,
+          "peers": 1,
+          "tip": "03c3604cf49f6beae83810481ada7832566aa598470fb17dcd46586c93dcddcb"
+        }
+      ]
+    },
+    {
+      "note": "Cinder produced 4 blocks. All sites verified the new tip.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 12,
+          "generated": 4,
+          "peers": 2,
+          "tip": "2ad64094da7c8d127984212107a56e0c885ad55adb9a8a69c5a122e2621c80a6"
+        },
+        {
+          "site": "Bale",
+          "height": 12,
+          "generated": 4,
+          "peers": 1,
+          "tip": "2ad64094da7c8d127984212107a56e0c885ad55adb9a8a69c5a122e2621c80a6"
+        },
+        {
+          "site": "Cinder",
+          "height": 12,
+          "generated": 4,
+          "peers": 1,
+          "tip": "2ad64094da7c8d127984212107a56e0c885ad55adb9a8a69c5a122e2621c80a6"
+        }
+      ]
+    },
+    {
+      "note": "Bale stopped. Its data directory is intact.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 12,
+          "generated": 4,
+          "peers": 1,
+          "tip": "2ad64094da7c8d127984212107a56e0c885ad55adb9a8a69c5a122e2621c80a6"
+        },
+        {
+          "site": "Bale",
+          "height": null,
+          "generated": 4,
+          "peers": 0,
+          "tip": null
+        },
+        {
+          "site": "Cinder",
+          "height": 12,
+          "generated": 4,
+          "peers": 1,
+          "tip": "2ad64094da7c8d127984212107a56e0c885ad55adb9a8a69c5a122e2621c80a6"
+        }
+      ]
+    },
+    {
+      "note": "Cinder covered the next 4 blocks while Bale was offline.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 16,
+          "generated": 4,
+          "peers": 1,
+          "tip": "7a4ac79322fa27fb65119dd97a9021110e12f7ca3d2d67b8fdc4642b16340b8d"
+        },
+        {
+          "site": "Bale",
+          "height": null,
+          "generated": 4,
+          "peers": 0,
+          "tip": null
+        },
+        {
+          "site": "Cinder",
+          "height": 16,
+          "generated": 8,
+          "peers": 1,
+          "tip": "7a4ac79322fa27fb65119dd97a9021110e12f7ca3d2d67b8fdc4642b16340b8d"
+        }
+      ]
+    },
+    {
+      "note": "Bale rejoined from disk and downloaded the missing blocks.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 16,
+          "generated": 4,
+          "peers": 2,
+          "tip": "7a4ac79322fa27fb65119dd97a9021110e12f7ca3d2d67b8fdc4642b16340b8d"
+        },
+        {
+          "site": "Bale",
+          "height": 16,
+          "generated": 4,
+          "peers": 1,
+          "tip": "7a4ac79322fa27fb65119dd97a9021110e12f7ca3d2d67b8fdc4642b16340b8d"
+        },
+        {
+          "site": "Cinder",
+          "height": 16,
+          "generated": 8,
+          "peers": 1,
+          "tip": "7a4ac79322fa27fb65119dd97a9021110e12f7ca3d2d67b8fdc4642b16340b8d"
+        }
+      ]
+    },
+    {
+      "note": "Bale resumed mining. All three sites report the same block hash.",
+      "nodes": [
+        {
+          "site": "Atlas",
+          "height": 20,
+          "generated": 4,
+          "peers": 2,
+          "tip": "5c524c412fd8411156ecb44891a83e7016fdc22f09bc71b5a85f93e76fd4123e"
+        },
+        {
+          "site": "Bale",
+          "height": 20,
+          "generated": 8,
+          "peers": 1,
+          "tip": "5c524c412fd8411156ecb44891a83e7016fdc22f09bc71b5a85f93e76fd4123e"
+        },
+        {
+          "site": "Cinder",
+          "height": 20,
+          "generated": 8,
+          "peers": 1,
+          "tip": "5c524c412fd8411156ecb44891a83e7016fdc22f09bc71b5a85f93e76fd4123e"
+        }
+      ]
+    }
+  ]
+}
